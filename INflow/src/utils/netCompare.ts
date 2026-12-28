@@ -38,10 +38,19 @@ export function compareNet(props: PropsNetCompare): Net {
         nodesComp.push(nodeComp);
     });
 
+    // Edge ids are renumbered per file, so they are not edge identity.
+    // A wire is identified by the two ports it connects. Internal
+    // targetHandles carry a trailing 't' (see dataManagement.ts), which
+    // is stripped so edges from both nets compare on the same ports.
+    const normalizeTargetHandle = (handle?: string | null): string =>
+        handle?.endsWith('t') ? handle.slice(0, -1) : (handle ?? '');
+    const edgeKey = (edge: Edge): string =>
+        `${edge.source}:${edge.sourceHandle ?? ''}->${edge.target}:${normalizeTargetHandle(edge.targetHandle)}`;
+
     const updateEdge = (edge: Edge) => {
-        const edgeExisted = netTwo.edges.find(e => e.id === edge.id);
+        const edgeExisted = netTwo.edges.some(e => edgeKey(e) === edgeKey(edge));
         return edgeExisted
-            ? { ...edgeExisted, style: edge.style, type: typeEdge }
+            ? { ...edge, type: typeEdge }
             : { ...edge, style: { ...edge.style, stroke: color }, type: typeEdge };
     };
 

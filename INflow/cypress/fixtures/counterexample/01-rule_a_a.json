@@ -1,0 +1,191 @@
+{
+  "agents": [
+    {
+      "id": "n4",
+      "label": "A",
+      "auxiliaryPorts": [
+        {
+          "id": "P1"
+        },
+        {
+          "id": "P2"
+        }
+      ],
+      "principalPort": {
+        "id": "P0"
+      }
+    },
+    {
+      "id": "n1",
+      "label": "D",
+      "auxiliaryPorts": [
+        {
+          "id": "P1"
+        },
+        {
+          "id": "P2"
+        }
+      ],
+      "principalPort": {
+        "id": "P0"
+      }
+    },
+    {
+      "id": "n3",
+      "label": "A",
+      "auxiliaryPorts": [
+        {
+          "id": "P1"
+        },
+        {
+          "id": "P2"
+        }
+      ],
+      "principalPort": {
+        "id": "P0"
+      }
+    },
+    {
+      "id": "n2",
+      "label": "A",
+      "auxiliaryPorts": [
+        {
+          "id": "P1"
+        },
+        {
+          "id": "P2"
+        }
+      ],
+      "principalPort": {
+        "id": "P0"
+      }
+    },
+    {
+      "id": "n5",
+      "label": "A",
+      "auxiliaryPorts": [
+        {
+          "id": "P1"
+        },
+        {
+          "id": "P2"
+        }
+      ],
+      "principalPort": {
+        "id": "P0"
+      }
+    },
+    {
+      "id": "n7",
+      "label": "A",
+      "auxiliaryPorts": [
+        {
+          "id": "P1"
+        },
+        {
+          "id": "P2"
+        }
+      ],
+      "principalPort": {
+        "id": "P0"
+      }
+    },
+    {
+      "id": "n6",
+      "label": "D",
+      "auxiliaryPorts": [
+        {
+          "id": "P1"
+        },
+        {
+          "id": "P2"
+        }
+      ],
+      "principalPort": {
+        "id": "P0"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "source": "n1",
+      "target": "n4",
+      "sourcePort": "P2",
+      "targetPort": "P2",
+      "activePair": false
+    },
+    {
+      "id": "e2",
+      "source": "n3",
+      "target": "n4",
+      "sourcePort": "P1",
+      "targetPort": "P0",
+      "activePair": false
+    },
+    {
+      "id": "e3",
+      "source": "n2",
+      "target": "n3",
+      "sourcePort": "P0",
+      "targetPort": "P2",
+      "activePair": false
+    },
+    {
+      "id": "e4",
+      "source": "n1",
+      "target": "n3",
+      "sourcePort": "P1",
+      "targetPort": "P0",
+      "activePair": false
+    },
+    {
+      "id": "e5",
+      "source": "n2",
+      "target": "n2",
+      "sourcePort": "P1",
+      "targetPort": "P2",
+      "activePair": false
+    },
+    {
+      "id": "e6",
+      "source": "n5",
+      "target": "n7",
+      "sourcePort": "P1",
+      "targetPort": "P1",
+      "activePair": false
+    },
+    {
+      "id": "e7",
+      "source": "n6",
+      "target": "n7",
+      "sourcePort": "P2",
+      "targetPort": "P2",
+      "activePair": false
+    },
+    {
+      "id": "e8",
+      "source": "n6",
+      "target": "n7",
+      "sourcePort": "P1",
+      "targetPort": "P0",
+      "activePair": false
+    },
+    {
+      "id": "e9",
+      "source": "n5",
+      "target": "n6",
+      "sourcePort": "P2",
+      "targetPort": "P0",
+      "activePair": false
+    },
+    {
+      "id": "e10",
+      "source": "n1",
+      "target": "n5",
+      "sourcePort": "P0",
+      "targetPort": "P0",
+      "activePair": true
+    }
+  ]
+}
