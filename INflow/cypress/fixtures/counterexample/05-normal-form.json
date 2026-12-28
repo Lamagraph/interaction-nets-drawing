@@ -1,0 +1,83 @@
+{
+  "agents": [
+    {
+      "id": "n4",
+      "label": "A",
+      "auxiliaryPorts": [
+        {
+          "id": "P1"
+        },
+        {
+          "id": "P2"
+        }
+      ],
+      "principalPort": {
+        "id": "P0"
+      }
+    },
+    {
+      "id": "n8",
+      "label": "D",
+      "auxiliaryPorts": [
+        {
+          "id": "P1"
+        },
+        {
+          "id": "P2"
+        }
+      ],
+      "principalPort": {
+        "id": "P0"
+      }
+    },
+    {
+      "id": "n11",
+      "label": "A",
+      "auxiliaryPorts": [
+        {
+          "id": "P1"
+        },
+        {
+          "id": "P2"
+        }
+      ],
+      "principalPort": {
+        "id": "P0"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "source": "n4",
+      "target": "n11",
+      "sourcePort": "P2",
+      "targetPort": "P0",
+      "activePair": false
+    },
+    {
+      "id": "e2",
+      "source": "n8",
+      "target": "n11",
+      "sourcePort": "P2",
+      "targetPort": "P1",
+      "activePair": false
+    },
+    {
+      "id": "e3",
+      "source": "n4",
+      "target": "n8",
+      "sourcePort": "P0",
+      "targetPort": "P1",
+      "activePair": false
+    },
+    {
+      "id": "e4",
+      "source": "n8",
+      "target": "n11",
+      "sourcePort": "P0",
+      "targetPort": "P2",
+      "activePair": false
+    }
+  ]
+}

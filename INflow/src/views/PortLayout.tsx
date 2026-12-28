@@ -26,15 +26,15 @@ export default (props: HandleProps): JSX.Element => {
 
     setIsNotConnectable(idsEdge.length > 0);
 
+    // A port may carry at most one edge. Keep the first edge seen for
+    // this handle and drop any further ones. Self-loops
+    // (source === target, e.g. n2/P1-n2/P2) are legitimate wires and
+    // must not be treated as invalid here.
     const idsEdgeInvalid: string[] = [];
-    const connects = [...connectionsS, ...connectionsT];
-    connects.forEach(ed => {
-      if (ed.source === ed.target) idsEdgeInvalid.push(ed.edgeId);
-    });
-
-    if (idsEdge.length > 1) {
-      const idEdgeValid = idsEdge.find(id => !idsEdgeInvalid.includes(id));
-      idsEdge.forEach(id => {
+    const idsEdgeUnique = [...new Set(idsEdge)];
+    if (idsEdgeUnique.length > 1) {
+      const idEdgeValid = idsEdgeUnique[0];
+      idsEdgeUnique.forEach(id => {
         if (id !== idEdgeValid) idsEdgeInvalid.push(id);
       });
     }
