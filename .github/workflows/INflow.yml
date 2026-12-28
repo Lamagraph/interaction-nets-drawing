@@ -50,7 +50,7 @@ jobs:
       - uses: ./.github/actions/setup-node
 
       - name: Run Cypress
-        uses: cypress-io/github-action@v6.10.0
+        uses: cypress-io/github-action@v7.4.11
         with:
           working-directory: ./INflow
           start: npm run dev
